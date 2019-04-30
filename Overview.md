@@ -26,3 +26,6 @@ Remove crew. When requested (or at check out) prompt users, “Would like to dit
 - Destination/amenities. Connect to travel sites (Yelp, for example) to show all features, activities, destinations in your area with reviews and contact info.
 
 - Multiple organizations. Make the app available to more than one company so that a user can select “company” and then find people within their organization.
+
+###Notes:
+- Access the [Playover Overview Google Drive doc](https://docs.google.com/document/d/1p1P8Eoi_KbTod7B4RBfyhxq7m_CDGPdYIrnvkzffDTU/edit)
